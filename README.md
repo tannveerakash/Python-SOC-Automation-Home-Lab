@@ -177,3 +177,55 @@ M.S. Cybersecurity | Wright State University
 [LinkedIn](https://www.linkedin.com/in/tanveer-akash-matha-4ab335204/)
 
 [GitHub](https://github.com/tannveerakash)
+
+
+
+
+## Project Screenshots
+
+### 1. Network Configuration
+
+Configured a static IPv4 address on Ubuntu and successfully verified connectivity with Kali Linux.
+
+![Network Configuration](screenshots/01-network-configuration.png)
+
+### 2. Network Connectivity Testing
+
+Validated communication between Kali Linux and Ubuntu with 0% packet loss.
+
+![Connectivity Test](screenshots/02-connectivity-test.png)
+
+### 3. Normal ICMP Traffic Capture
+
+Captured normal ICMP echo requests and replies using Wireshark.
+
+![Normal Traffic Capture](screenshots/03-normal-traffic-capture.png)
+
+### 4. Normal Traffic Detection
+
+The Python detection script identified a peak of 10 ICMP requests, which remained below the configured threshold of 15 requests within 10 seconds.
+
+![Normal Traffic Detection](screenshots/05-normal-traffic-detection.png)
+
+### 5. Controlled High-Volume Traffic Simulation
+
+Generated higher-volume ICMP traffic inside the isolated virtual laboratory to validate the detection mechanism.
+
+![High Volume Traffic](screenshots/06-high-volume-traffic.png)
+
+### 6. Network Traffic Investigation
+
+Analyzed the captured packets using Wireshark to identify ICMP echo requests originating from the test machine.
+
+![Wireshark Investigation](screenshots/07-wireshark-investigation.png)
+
+### 7. Final Python Detection Results
+
+The Python script successfully differentiated normal traffic from anomalous traffic and generated a security alert.
+
+- Normal traffic: 10 requests — NORMAL
+- High-volume traffic: 25 requests — ALERT
+- Detection threshold: 15 requests in 10 seconds
+
+![Final Detection Results](screenshots/08-final-detection-results.png)
+
