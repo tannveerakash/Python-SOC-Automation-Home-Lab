@@ -1,0 +1,7 @@
+=== SOC NETWORK TRAFFIC ANALYSIS ===
+File: normal_traffic.csv
+Threshold: 15 requests in 10 seconds
+
+Source IP: 192.168.50.10
+Peak ICMP requests: 10
+[NORMAL] Traffic below threshold.
