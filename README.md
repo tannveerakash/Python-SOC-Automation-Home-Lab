@@ -229,3 +229,44 @@ The Python script successfully differentiated normal traffic from anomalous traf
 
 ![Final Detection Results](screenshots/08-final-detection-results.png)
 
+
+
+## Usage
+
+### Prerequisites
+
+- Python 3
+- No external Python packages required
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/tannveerakash/Python-SOC-Automation-Home-Lab.git
+cd Python-SOC-Automation-Home-Lab
+```
+
+### Analyze Normal Network Traffic
+
+```bash
+python3 soc_detection.py data/normal_traffic.csv
+```
+
+### Analyze High-Volume Network Traffic
+
+```bash
+python3 soc_detection.py data/high_volume_traffic.csv
+```
+
+### Analysis Reports
+
+- [Normal Traffic Report](reports/normal_analysis.txt)
+- [Security Alert Report](reports/alert_analysis.txt)
+
+### Source Code
+
+- [Python SOC Detection Script](soc_detection.py)
+
+### Network Traffic Datasets
+
+- [Normal Traffic Dataset](data/normal_traffic.csv)
+- [High-Volume Traffic Dataset](data/high_volume_traffic.csv)
