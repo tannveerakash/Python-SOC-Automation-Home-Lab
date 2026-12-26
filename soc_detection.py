@@ -5,7 +5,7 @@ from collections import defaultdict, deque
 THRESHOLD = 15
 WINDOW = 10
 
-filename = sys.argv[1] if len(sys.argv) > 1 else "normal_traffic.csv"
+filename = sys.argv[1] if len(sys.argv) > 1 else "data/normal_traffic.csv"
 
 packet_times = defaultdict(deque)
 peak_counts = defaultdict(int)
